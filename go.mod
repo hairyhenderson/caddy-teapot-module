@@ -2,7 +2,7 @@ module github.com/hairyhenderson/caddy-teapot-module
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require github.com/caddyserver/caddy/v2 v2.11.9
 
