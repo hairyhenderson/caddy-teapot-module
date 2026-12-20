@@ -13,14 +13,14 @@ jobs:
   lint:
     runs-on: ubuntu-26.04
     container:
-      image: ghcr.io/hairyhenderson/gomplate-ci-build:latest@sha256:dbebdeda3b8c29b0b2a00e15fc7aa69c1de95dd4518f56a052a4df91756d8cb2
+      image: ghcr.io/hairyhenderson/gomplate-ci-build:latest@sha256:ed10477a2f8811cfed393b4172d176a9a845411d6a992712f1449322a9ca5254
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - run: golangci-lint run --verbose --max-same-issues=0 --max-issues-per-linter=0
   build:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/hairyhenderson/gomplate-ci-build:latest@sha256:dbebdeda3b8c29b0b2a00e15fc7aa69c1de95dd4518f56a052a4df91756d8cb2
+      image: ghcr.io/hairyhenderson/gomplate-ci-build:latest@sha256:ed10477a2f8811cfed393b4172d176a9a845411d6a992712f1449322a9ca5254
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - run: go build -buildvcs=false .
